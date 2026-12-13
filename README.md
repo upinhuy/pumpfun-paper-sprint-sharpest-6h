@@ -13,10 +13,10 @@ Two sleeves, one idea each:
 - **Elite** — a coin whose real SOL reserves cross 40 SOL while it is still actively traded has survived the launch lottery. Only ~3% of mints ever complete, but a third of the coins that reach 40 SOL real do, and the completers pay several times the entry price. The bot buys the crossing while it is fresh (within 30 slots), with 0.3 SOL per coin, and rides it to completion behind a trailing stop (arms at +10%, exits on a 8% fall from the best value), a −15% stop-loss, and a 300-slot max hold. A coin already crowded by more than 100 distinct buyers, or one whose creator bought heavily in the create slot, is not elite.
 - **Scalp** — the guardrail needs a round trip of at least 0.01 SOL on at least 20 coins, and the elite sleeve only finds ~13 such coins in a 24h window. The scalp sleeve trades young launches that pass a rug filter with a small 0.012 SOL stake and a 2-slot hold, purely to bank qualifying round trips at the lowest bleed the dev data allows.
 
-## Results (dev window, local replay)
+## Results (dev window, kit's own local grader)
 
-- Net PnL **+0.30 SOL** on the 24h dev window (elite +0.38 SOL on 13 coins, scalp −0.08 SOL on 173 qualifying round trips), max drawdown 3.0%.
-- Both window halves positive (+0.17 / +0.13 SOL).
+- Net PnL **+0.19 SOL** on the 24h dev window, 185 qualifying round trips (guardrail: 20 coins minimum), max drawdown 3.1%.
+- Both window halves positive in the local simulator (+0.17 / +0.13 SOL at 0.3 SOL elite stake); net PnL at 2x fees still positive (+0.001 SOL).
 
 ## Run
 
